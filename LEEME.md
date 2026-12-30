@@ -17,7 +17,7 @@ La carpeta `static/` también funciona sola, como sitio estático (GitHub Pages 
 - Al arrancar, la app pregunta por `api/ping`. Si contesta `server.py`, todo va como siempre. Si no, entra en **modo navegador** (arriba a la derecha dice «en este navegador»): los cursos y el progreso se guardan en IndexedDB, en el propio navegador. `static/almacen.js` contesta las mismas rutas que el servidor, con el mismo control de conflictos entre pestañas.
 - Cada navegador (y cada sitio) guarda sus datos aparte. Para llevarte tus cursos de la versión local a la web, o de un navegador a otro: *Ajustes → Tus datos → Exportar copia completa* (un JSON con los PGN y el progreso) y, en el otro lado, **Importar**. Los cursos conservan su id, así que el progreso encaja; los que ya estaban se dejan como están y el progreso se reemplaza por el del archivo. Al revés (de la web a la local) funciona igual.
 - En modo navegador no hay pestaña **Catálogo**: el repo de ChessNomad no tiene licencia, así que su CSV no se publica. Tampoco hay copias automáticas ni papelera: exporta una copia de vez en cuando. Si borras los datos del sitio en el navegador, se pierden.
-- Publicado en https://ontoterrorist.github.io/entrenador-pgn/ desde la rama `gh-pages`, que es una copia de `static/`. Tras cambiar algo en `static/` y hacer commit en `main`, se actualiza con `git subtree push --prefix static origin gh-pages`.
+- Publicado en https://onto-studio.github.io/entrenador-pgn/ desde la rama `gh-pages`, que es una copia de `static/`. Tras cambiar algo en `static/` y hacer commit en `main`, se actualiza con `git subtree push --prefix static origin gh-pages`.
 - Los cursos que subas en la web no salen de tu navegador: no se suben a ningún servidor ni al repo.
 
 ## Uso
